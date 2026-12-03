@@ -3,7 +3,7 @@
 # Born2Transcend
 
 <p align="center">
-<img src="https://github.com/AlexPhoenix42/42_Transcendence_team/.Born2Transcend.png">
+<img src="https://github.com/AlexPhoenix42/42_Transcendence_team/blob/main/.Born2Transcend.png">
 </p>
 
 ## Description
