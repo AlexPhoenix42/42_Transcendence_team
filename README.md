@@ -2,6 +2,10 @@
 
 # Born2Transcend
 
+<p align="center">
+<img src="https://github.com/AlexPhoenix42/42_Transcendence_team/.Born2Transcend.png">
+</p>
+
 ## Description
 
 Born2Transcend is a full-stack web application which hosts and serves a chess game, a multiplayer Pacman game, Goose game, global and private chat. The chess game allows you to learn chess in practice mode against an AI, chat to a dedicated AI chess coach, play against your friends remotely and play in tournaments. The Pacman multiplayer game is a fresh take on the traditional Pacman game, where you can play with multiple friends remotely, and fight some powerful ghosts! The old classic Goose game with a fun twist. Adding a Wizard chasing players around and asking them questions once a player is caught. If the player fails to answer three question in a row they might end-up in prison for a few rounds.
